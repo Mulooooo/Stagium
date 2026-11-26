@@ -6,6 +6,8 @@
 > Ce projet a été développé et testé sous **Arch Linux**. Les chemins système (`/etc/httpd/`, `/srv/http/`, etc.) sont spécifiques à Arch. Sur d'autres distros ces chemins peuvent différer.
 > This project was developed and tested on **Arch Linux**. System paths (`/etc/httpd/`, `/srv/http/`, etc.) are Arch-specific. They may differ on other distributions.
 
+[![Vidéo de démonstration](https://img.youtube.com/vi/16FlXmKgbi0/maxresdefault.jpg)](https://youtu.be/16FlXmKgbi0)
+
 ---
 
 ## 🇫🇷 Français
